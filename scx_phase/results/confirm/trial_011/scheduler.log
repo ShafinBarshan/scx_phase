@@ -1,0 +1,3 @@
+READY normal_slice_ns=20000000 memory_slice_ns=40000000 burst_ns=4000000 window_ns=20000000 faults=128 confirm=1 boost_ns=500000 memory=0
+EXIT: unregistered from user space
+events=0 dropped=0 missing=0 status=0

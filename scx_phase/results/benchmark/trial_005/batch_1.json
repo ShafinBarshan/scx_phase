@@ -1,0 +1,7 @@
+{
+  "jobs": 96,
+  "minor_faults": 458483,
+  "major_faults": 0,
+  "voluntary_switches": 862,
+  "involuntary_switches": 2075
+}

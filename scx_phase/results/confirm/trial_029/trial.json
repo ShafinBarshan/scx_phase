@@ -1,0 +1,16 @@
+{
+  "repeat": 3,
+  "value": 8,
+  "scenario": "16_clients",
+  "clients": 16,
+  "workers": 2,
+  "preset": 1,
+  "params": {
+    "burst_us": 4000,
+    "confirm": 8,
+    "window_us": 20000,
+    "faults": 128,
+    "boost_us": 500,
+    "memory": false
+  }
+}

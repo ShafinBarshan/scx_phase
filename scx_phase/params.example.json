@@ -1,0 +1,8 @@
+{
+  "burst_us": 3000,
+  "confirm": 3,
+  "window_us": 20000,
+  "faults": 128,
+  "boost_us": 500,
+  "memory": true
+}

@@ -1,0 +1,6 @@
+kind,duration_ms,burst_us,period_us,jitter_pct,expected
+periodic,2000,500,60000,0,1
+compute,2000,0,0,0,2
+fault_churn,3000,0,0,0,3
+compute,2000,0,0,0,2
+periodic,2000,500,60000,0,1

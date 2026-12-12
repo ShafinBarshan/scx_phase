@@ -1,0 +1,6 @@
+{
+  "repeat": 3,
+  "scheduler": "eevdf",
+  "scenario": "compile",
+  "seed": 45
+}

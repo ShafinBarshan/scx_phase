@@ -1,0 +1,6 @@
+{
+  "repeat": 3,
+  "scheduler": "scx_phase",
+  "scenario": "analytics",
+  "seed": 45
+}

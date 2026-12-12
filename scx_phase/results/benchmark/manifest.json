@@ -1,0 +1,145 @@
+{
+  "kernel": "7.0.0-43-generic",
+  "params": {
+    "burst_us": 4000,
+    "confirm": 3,
+    "window_us": 20000,
+    "faults": 1024,
+    "boost_us": 4000,
+    "memory": true
+  },
+  "settings": {
+    "phase": "/home/sbarsh/project_sched/linux_7.0/tools/sched_ext/build/bin/scx_phase",
+    "simple": "/home/sbarsh/project_sched/linux_7.0/tools/sched_ext/build/bin/scx_simple",
+    "params": "parameters.json",
+    "source": "/home/sbarsh/project_sched/scx_phase/workload.c",
+    "out": "/home/sbarsh/project_sched/scx_phase/results/benchmark",
+    "cpu": 1,
+    "control_cpu": 0,
+    "seconds": 20,
+    "warmup": 3,
+    "repeats": 3,
+    "rate": 50,
+    "workers": 2,
+    "seed": 42,
+    "simple_ops": "simple",
+    "scenario": [
+      "compile",
+      "analytics"
+    ],
+    "dry_run": false
+  },
+  "trials": [
+    {
+      "repeat": 1,
+      "scheduler": "scx_simple",
+      "scenario": "analytics",
+      "seed": 43
+    },
+    {
+      "repeat": 1,
+      "scheduler": "eevdf",
+      "scenario": "analytics",
+      "seed": 43
+    },
+    {
+      "repeat": 1,
+      "scheduler": "scx_simple",
+      "scenario": "compile",
+      "seed": 43
+    },
+    {
+      "repeat": 1,
+      "scheduler": "scx_phase",
+      "scenario": "compile",
+      "seed": 43
+    },
+    {
+      "repeat": 1,
+      "scheduler": "eevdf",
+      "scenario": "compile",
+      "seed": 43
+    },
+    {
+      "repeat": 1,
+      "scheduler": "scx_phase",
+      "scenario": "analytics",
+      "seed": 43
+    },
+    {
+      "repeat": 2,
+      "scheduler": "scx_simple",
+      "scenario": "analytics",
+      "seed": 44
+    },
+    {
+      "repeat": 2,
+      "scheduler": "eevdf",
+      "scenario": "compile",
+      "seed": 44
+    },
+    {
+      "repeat": 2,
+      "scheduler": "scx_simple",
+      "scenario": "compile",
+      "seed": 44
+    },
+    {
+      "repeat": 2,
+      "scheduler": "scx_phase",
+      "scenario": "compile",
+      "seed": 44
+    },
+    {
+      "repeat": 2,
+      "scheduler": "scx_phase",
+      "scenario": "analytics",
+      "seed": 44
+    },
+    {
+      "repeat": 2,
+      "scheduler": "eevdf",
+      "scenario": "analytics",
+      "seed": 44
+    },
+    {
+      "repeat": 3,
+      "scheduler": "scx_simple",
+      "scenario": "analytics",
+      "seed": 45
+    },
+    {
+      "repeat": 3,
+      "scheduler": "eevdf",
+      "scenario": "analytics",
+      "seed": 45
+    },
+    {
+      "repeat": 3,
+      "scheduler": "scx_simple",
+      "scenario": "compile",
+      "seed": 45
+    },
+    {
+      "repeat": 3,
+      "scheduler": "eevdf",
+      "scenario": "compile",
+      "seed": 45
+    },
+    {
+      "repeat": 3,
+      "scheduler": "scx_phase",
+      "scenario": "compile",
+      "seed": 45
+    },
+    {
+      "repeat": 3,
+      "scheduler": "scx_phase",
+      "scenario": "analytics",
+      "seed": 45
+    }
+  ],
+  "source_sha256": "e3583bdd16a411034de894aba9ca192d03e0d82681ead752fe08909dc8276485",
+  "db_sha256": "be318ae9912d6fbcfc0a398a47e9d7ec755d6f14f385c9e01efee46012f757b5",
+  "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+}

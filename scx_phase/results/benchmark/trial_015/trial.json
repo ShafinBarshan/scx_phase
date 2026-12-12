@@ -1,0 +1,6 @@
+{
+  "repeat": 3,
+  "scheduler": "scx_simple",
+  "scenario": "compile",
+  "seed": 45
+}

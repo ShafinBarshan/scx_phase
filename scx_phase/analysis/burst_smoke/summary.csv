@@ -1,0 +1,5 @@
+scenario,value,n,min_worker_jobs,min_requests,p99_ms,p99_ms_sd,requests_s,requests_s_sd,batch_mib_s,batch_mib_s_sd,socket_errors,socket_errors_sd,http_errors,http_errors_sd,system_memory_grants,system_memory_grants_sd,system_boosts,system_boosts_sd
+2_clients,1000,1,217,1719,17.11,0,336.29,0,24.626257403661103,0,0.0,0,0.0,0,0.0,0,2948.0,0
+2_clients,3000,1,217,1725,15.63,0,341.74,0,24.909293080608585,0,0.0,0,0.0,0,0.0,0,2924.0,0
+8_clients,1000,1,206,40023,14.81,0,7799.15,0,23.410085340005903,0,0.0,0,0.0,0,0.0,0,5570.0,0
+8_clients,3000,1,203,38398,14.58,0,7599.93,0,23.297450596068924,0,0.0,0,0.0,0,0.0,0,5439.0,0

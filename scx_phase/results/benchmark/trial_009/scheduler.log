@@ -1,0 +1,25 @@
+local=4 global=2
+local=322 global=87
+local=570 global=293
+local=779 global=510
+local=1012 global=734
+local=1253 global=946
+local=1458 global=1156
+local=1696 global=1397
+local=1889 global=1654
+local=2134 global=1889
+local=2341 global=2102
+local=2581 global=2322
+local=2850 global=2543
+local=3087 global=2759
+local=3301 global=2979
+local=3516 global=3191
+local=3706 global=3406
+local=3945 global=3618
+local=4114 global=3816
+local=4314 global=4027
+local=4514 global=4218
+local=4704 global=4417
+local=4882 global=4610
+local=5058 global=4818
+EXIT: unregistered from user space

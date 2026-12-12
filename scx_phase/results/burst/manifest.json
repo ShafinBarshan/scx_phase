@@ -1,0 +1,698 @@
+{
+  "study": "burst",
+  "parameter": "burst_us",
+  "seconds": 20,
+  "seed": 42,
+  "cpu": 1,
+  "client_cpu": 0,
+  "kernel": "7.0.0-43-generic",
+  "scheduler": {
+    "path": "/home/sbarsh/project_sched/linux_7.0/tools/sched_ext/build/bin/scx_phase",
+    "sha256": "7eac5e9ef8b2b44f385fe3f0f765ad98ce25ec9a00e0fb1807f2af7aa6815fcf",
+    "bytes": 1261896
+  },
+  "corpus": {
+    "path": "/home/sbarsh/project_sched/scx_phase/corpus.tar",
+    "sha256": "f74995edfdd59bdc0d75d6b8a6b6c2ce961f1cbf967de53f2fe0d1ab09a11b76",
+    "bytes": 307200
+  },
+  "http_file": {
+    "path": "/home/sbarsh/project_sched/scx_phase/page.txt",
+    "sha256": "fab8048e5b3a8cdc2d4eac860b213e561d99218828f26c34f9481f074a04d8c6",
+    "bytes": 15310
+  },
+  "plan": [
+    {
+      "repeat": 1,
+      "value": 4000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 10000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 3000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 3000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 10000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 6000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 2000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 1000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 4000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 1000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 2000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 500,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 500,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 1,
+      "value": 6000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 1000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 2000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 3000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 4000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 3000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 6000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 2000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 10000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 4000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 6000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 1000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 500,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 10000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 2,
+      "value": 500,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 3000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 4000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 1000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 6000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 6000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 6000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 10000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 500,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 10000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 10000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 2000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 3000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 3000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 1000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 1000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 500,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 500,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 2000,
+      "scenario": "2_clients",
+      "clients": 2,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 2000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    },
+    {
+      "repeat": 3,
+      "value": 4000,
+      "scenario": "8_clients",
+      "clients": 8,
+      "workers": 2,
+      "preset": 1,
+      "params": {
+        "burst_us": 4000,
+        "confirm": 1,
+        "window_us": 20000,
+        "faults": 128,
+        "boost_us": 500,
+        "memory": false
+      }
+    }
+  ]
+}

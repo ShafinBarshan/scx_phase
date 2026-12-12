@@ -1,0 +1,1 @@
+{"ok":true,"local":4864,"shared":6211,"boosts":0,"transitions":411,"emitted":0,"received":0,"dropped":0,"missing_state":0,"exit_code":0,"slice_ns":20000000,"memory_slice_ns":40000000,"memory_slice_grants":0,"config":{"burst_us":4000,"confirm":3,"window_us":20000,"faults":32768,"boost_us":0,"memory":true}}
